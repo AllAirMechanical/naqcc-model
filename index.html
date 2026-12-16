@@ -696,7 +696,7 @@ const scene = new THREE.Scene();
 const camera = new THREE.PerspectiveCamera(38, 1, 0.1, 5000);
 camera.position.set(80, 60, 80);
 const controls = new OrbitControls(camera, renderer.domElement);
-// Free navigation (Raj 2026-11-04: "proper control freedom"): the wheel (zoomAt), left-drag look (lookStart) and
+// Free navigation (2026-11-04: "proper control freedom"): the wheel (zoomAt), left-drag look (lookStart) and
 // W A S D / Shift / Ctrl flying (stepFly) are ours; OrbitControls keeps orbit (middle or Alt + left-drag), pan
 // (right-drag) and touch.
 Object.assign(controls, { enableDamping: true, dampingFactor: 0.12, screenSpacePanning: true, rotateSpeed: 0.75,
@@ -1175,7 +1175,7 @@ function focusPoint(p, size = 4) {
 // ------------------------------------------------------------------ navigation: free zoom, look and fly
 // Wheel / + / - queue a camera translation ("glide") along the ray under the cursor, eased over a few frames, so
 // the point under the cursor stays under it. Each notch moves a share of the distance to that point but never
-// less than ZOOM_MIN, so the zoom never stalls in front of a surface: it carries on through it (Raj 2026-11-04:
+// less than ZOOM_MIN, so the zoom never stalls in front of a surface: it carries on through it (2026-11-04:
 // "at some points it stops zooming"). The orbit target is re-anchored at that depth on the view axis: the view
 // direction stays, and updateNearFar() pulls the near plane in as you get close, so nothing is clipped away.
 const glide = new THREE.Vector3();
