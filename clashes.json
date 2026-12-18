@@ -1,12 +1,12 @@
 {
  "summary": {
   "project": "NAQCC - The New Aquatic & Community Center at Heather Farm Park (AAM 26.06)",
-  "generated": "2026-12-18T22:11:33Z",
+  "generated": "2026-12-18T23:09:30Z",
   "inputs": [
    "data/model.json"
   ],
   "issues": 2341,
-  "raw_count": 5018,
+  "raw_count": 5016,
   "by_severity": {
    "critical": 1,
    "major": 1235,
@@ -401,7 +401,7 @@
    }
   },
   "elements_checked": {
-   "MEP": 2466,
+   "MEP": 2456,
    "PLB": 9857,
    "FP": 6204,
    "ELE": 2640,
@@ -410,8 +410,8 @@
    "ARC": 1201,
    "STR": 5951
   },
-  "candidate_pairs": 22074,
-  "runtime_s": 90.54,
+  "candidate_pairs": 22060,
+  "runtime_s": 77.89,
   "tolerances_in": {
    "hard_over": 0.5,
    "clearance_within": 1.0,
@@ -6545,7 +6545,7 @@
    "measured_braces_supports_clashed": {},
    "clearance_zones_soft_only": 214,
    "hanger_overlaps": 804,
-   "joints_folded_into_parent": 5120,
+   "joints_folded_into_parent": 5121,
    "orphan_details": 0,
    "orphan_detail_ids": [],
    "related_pairs_skipped": 17
@@ -6553,7 +6553,7 @@
   "data_warnings": [],
   "mesh_pieces": {
    "convex": 5592,
-   "components": 6702,
+   "components": 6693,
    "extruded": 142,
    "hull_fallback": 17
   },
@@ -88393,11 +88393,9 @@
    "elements": [
     "FIT-terminal_drop-535e79dd",
     "FIT-terminal_drop-36d23e62",
-    "FIT-terminal_drop-c5716199",
     "FP-SPK-CC-EA41"
    ],
    "names": [
-    "SA spin in 10\"ø",
     "SA spin in 10\"ø",
     "SA spin in 10\"ø",
     "2\" Schedule 10 FS pipe"
@@ -88416,8 +88414,7 @@
    "confidence": "assumed",
    "assumed_elements": [
     "FIT-terminal_drop-535e79dd",
-    "FIT-terminal_drop-36d23e62",
-    "FIT-terminal_drop-c5716199"
+    "FIT-terminal_drop-36d23e62"
    ],
    "resolution": "Coordinate with fire protection: raise SA 10ø 19\" (1\" clearance included), or offset the sprinkler pipe the other way - lowering would put it below the ceiling at 10'-0\".",
    "view": "below",
@@ -88440,16 +88437,6 @@
       108.008,
       -35.789,
       13.963
-     ]
-    },
-    {
-     "mep": "FIT-terminal_drop-c5716199",
-     "other": "FP-SPK-CC-EA41",
-     "penetration_in": 1.04,
-     "point": [
-      110.197,
-      -35.754,
-      14.043
      ]
     }
    ],
@@ -144395,11 +144382,9 @@
    "elements": [
     "FIT-terminal_drop-41266b85-flex",
     "FIT-terminal_drop-ab9a010f-flex",
-    "FIT-terminal_drop-c5716199-flex",
     "ARC-A3.11-GAP-W-EAST_K-5-UP"
    ],
    "names": [
-    "SA flex 10\"ø",
     "SA flex 10\"ø",
     "SA flex 10\"ø",
     "K-line wall above head of window type 4 (Conf Rm C111)"
@@ -144418,8 +144403,7 @@
    "confidence": "assumed",
    "assumed_elements": [
     "FIT-terminal_drop-41266b85-flex",
-    "FIT-terminal_drop-ab9a010f-flex",
-    "FIT-terminal_drop-c5716199-flex"
+    "FIT-terminal_drop-ab9a010f-flex"
    ],
    "resolution": "Request wall opening/sleeve; seal the penetration per spec (confirm the wall is not rated).",
    "view": "below",
@@ -144442,16 +144426,6 @@
       112.443,
       -28.977,
       13.51
-     ]
-    },
-    {
-     "mep": "FIT-terminal_drop-c5716199-flex",
-     "other": "ARC-A3.11-GAP-W-EAST_K-5-UP",
-     "penetration_in": 1.4,
-     "point": [
-      112.248,
-      -36.145,
-      10.827
      ]
     }
    ],
@@ -208240,5 +208214,5 @@
    }
   }
  ],
- "raw_count": 5018
+ "raw_count": 5016
 }
